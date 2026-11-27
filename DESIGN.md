@@ -29,3 +29,5 @@ The seven project entries and hero showreel now use work from the supplied Joshu
 Scroll reveals now replay on both downward and upward re-entry. Elements rearm only after fully leaving the viewport; upward entries use a shorter, top-origin reveal. Reduced motion and keyboard-focus visibility remain respected.
 
 A Media Library section sits after the portfolio, linking to the Google Drive archive of raw footage, project files and design exports. Section numbering shifted so the process, services, about, experience and contact labels run 03 to 07.
+
+An eighth entry, a vertical pools and tile contractor ad from the Real Estate folder, was added under Social. It was compressed to H.264 with a generated poster.

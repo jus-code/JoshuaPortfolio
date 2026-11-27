@@ -101,6 +101,22 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "real-estate-pools-tile-ad",
+    title: "Pools & Tile — Real Estate Ad",
+    category: "Social",
+    description: "A vertical UGC-style ad for a pool and tile contractor, built around on-screen captions, homeowner shots and a clear call to action.",
+    role: "Editor",
+    tools: ["CapCut"],
+    layout: "vertical",
+    placeholder: false,
+    media: {
+      type: "video",
+      src: "/work/real-estate-pools-tile-ad.mp4",
+      poster: "/work/real-estate-pools-tile-ad-poster.jpg",
+      alt: "Vertical pools and tile contractor real estate ad",
+    },
+  },
+  {
     id: "church-poster-series",
     title: "Church Poster Series",
     category: "Graphic design",
